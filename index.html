@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbería El Buen Corte (demo)</title>
+<style>
+  /* COLORES: cámbialos aquí */
+  :root { --fondo:#141414; --tarjeta:#1f1f1f; --texto:#f2eee6; --acento:#d4a24c; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { font-family:system-ui, Arial, sans-serif; background:var(--fondo); color:var(--texto); line-height:1.6; }
+  nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; padding:18px 6%; border-bottom:1px solid #333; }
+  nav a { color:var(--texto); text-decoration:none; margin-right:16px; }
+  header { text-align:center; padding:90px 20px; }
+  header h1 { font-size:clamp(2.2rem, 7vw, 4rem); color:var(--acento); line-height:1.15; }
+  .boton { display:inline-block; margin-top:28px; padding:14px 30px; background:var(--acento); color:#141414; font-weight:bold; border-radius:6px; text-decoration:none; }
+  section { max-width:1000px; margin:auto; padding:60px 20px; }
+  h2 { text-align:center; margin-bottom:30px; color:var(--acento); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:20px; }
+  .card { background:var(--tarjeta); padding:28px; border-radius:10px; text-align:center; }
+  .precio { font-size:1.8rem; font-weight:bold; margin-top:10px; }
+  .centro { text-align:center; }
+  footer { text-align:center; padding:24px; border-top:1px solid #333; font-size:.9rem; opacity:.7; }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>✂ El Buen Corte</strong>
+  <div><a href="#servicios">Servicios</a><a href="#horario">Horario</a><a href="#contacto">Contacto</a></div>
+</nav>
+
+<header>
+  <h1>Tu mejor corte,<br>sin complicaciones</h1>
+  <p>Cortes clásicos y modernos en un ambiente relajado.</p>
+  <a class="boton" href="#contacto">Reservar cita</a>
+</header>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="grid">
+    <div class="card"><h3>Corte de cabello</h3><p>Tijera o máquina, a tu estilo.</p><p class="precio">S/ 25</p></div>
+    <div class="card"><h3>Arreglo de barba</h3><p>Perfilado y toalla caliente.</p><p class="precio">S/ 18</p></div>
+    <div class="card"><h3>Corte + barba</h3><p>El servicio completo.</p><p class="precio">S/ 38</p></div>
+  </div>
+</section>
+
+<section id="horario" class="centro">
+  <h2>Horario</h2>
+  <p>Lunes a sábado: 9:00 a. m. – 8:00 p. m.</p>
+  <p>Domingo: 10:00 a. m. – 2:00 p. m.</p>
+</section>
+
+<section id="contacto" class="centro">
+  <h2>Contacto</h2>
+  <p>Av. Ejemplo 123, tu ciudad</p>
+  <!-- Para activar WhatsApp, reemplaza href="#contacto" por:
+       https://wa.me/ + código de país y número, sin espacios ni signos -->
+  <a class="boton" href="#contacto">Escribir por WhatsApp</a>
+</section>
+
+<footer>Página de demostración · Negocio y datos ficticios</footer>
+
+</body>
+</html>
